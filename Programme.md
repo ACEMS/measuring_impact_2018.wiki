@@ -4,11 +4,11 @@
 | Start | End | Activity |  
 |:---- |:---- |:---------- |    
 |8:45|9:00 | Registration |
-|9:00|9:20| Overview of Emerging Approaches to Measuring Impact - **[Adrian Barnett](http://staff.qut.edu.au/staff/barnetta/)**|
-|9:20| 9:40|Measuring influence of research beyond academia: finding evidence of and enhancing research engagement and impact - **[Quentin Pope](https://www.library.qut.edu.au/about/contact/staff/q_pope.jsp)**| 
-|9:40|10:00|Demonstrating Impact - **[Adrian Barnett](https://eprints.qut.edu.au/view/person/Barnsbee,_Louise.html)** and **[Louise Barnsbee](https://eprints.qut.edu.au/view/person/Barnsbee,_Louise.html)**|
+|9:00|9:20| Overview of Emerging Approaches to Measuring Impact - **[Adrian Barnett, QUT](http://staff.qut.edu.au/staff/barnetta/)**|
+|9:20| 9:40|Measuring influence of research beyond academia: finding evidence of and enhancing research engagement and impact - **[Quentin Pope, QUT](https://www.library.qut.edu.au/about/contact/staff/q_pope.jsp)**| 
+|9:40|10:00|Demonstrating Impact - **[Adrian Barnett, QUT](https://eprints.qut.edu.au/view/person/Barnsbee,_Louise.html)** and **[Louise Barnsbee, QUT](https://eprints.qut.edu.au/view/person/Barnsbee,_Louise.html)**|
 |10:00|10:30|Morning Tea |
-|10:30|11:00|Measuring Impact in the enabling sciences: ARC perspective - **[Liz Visher](https://au.linkedin.com/in/liz-visher-94868152)** - ARC Director|
+|10:30|11:00|Measuring Impact in the enabling sciences: ARC perspective - **[Liz Visher, ARC Director](https://au.linkedin.com/in/liz-visher-94868152)**|
 ||||
 |11:00|11:20|Impact and Engagement through The Conversation and Other Amplifier Platforms - **[Axel Bruns, Digital Media Research Centre, QUT](https://research.qut.edu.au/dmrc/people/axel-bruns/)** |
 |11:20|11:40|How can impact improve your research? (Virtual Presentation) - **[Simon Deeming, HMRI](https://hmri.org.au/researchers/simon-deeming)** |
