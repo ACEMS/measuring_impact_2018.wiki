@@ -1,6 +1,8 @@
 ## Measuring Impact in the Mathematical & Statistical Sciences
 #### Thursday, October 4th, 2018.
 
+The programme for the day is split into two sections. The morning will consist of a series for short presentations on approaches to measuring impact. The second part of the day will be a practical session spent working on open science tools for measuring impact posted on the [GitHub Issues](https://github.com/ACEMS/measuring_impact_2018/issues). To propose an idea for an open science tool, or see what others have suggested, head over to the [GitHub Issues](https://github.com/ACEMS/measuring_impact_2018/issues) page through the tab above. 
+
 | Start | End | Activity |  
 |:---- |:---- |:---------- |   
 |8:45|9:00 | Registration |
@@ -19,4 +21,4 @@
 |1:00|3:00|Developing Open Source Tools for Quantifying, Capturing, Summarising and Visualising Research Impact|
 |3:00|3:15|Afternoon Tea|
 |3:15|4:40|Continue working in groups|
-|4:40|5:00|Working groups present ideas and progress|
+|4:40|5:00|Short Presentations from Working Groups|
