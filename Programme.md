@@ -12,10 +12,10 @@
 ||||
 |11:00|11:20|Impact and Engagement through The Conversation and Other Amplifier Platforms - **[Axel Bruns, Digital Media Research Centre, QUT](https://research.qut.edu.au/dmrc/people/axel-bruns/)** |
 |11:20|11:40|How can impact improve your research? (Virtual Presentation) - **[Simon Deeming, HMRI](https://hmri.org.au/researchers/simon-deeming)** |
-|11:40|12:00|Demonstrating impact: Experience with QUT ERA case studies & Preparing for the future - **[Janet Baker, QUT](https://www.library.qut.edu.au/about/contact/staff/j_baker.jsp)  |
-|12:00 |12:20| *Discussion & brainstorming* ||
-|||What R tools can support researchers to measure and communicate impact? |
+|11:40|12:00|Demonstrating impact: Experience with QUT ERA case studies & Preparing for the future - **[Janet Baker, QUT](https://www.library.qut.edu.au/about/contact/staff/j_baker.jsp)**  |
+|12:00 |12:20| **Discussion & brainstorming** - What R tools can support researchers to measure and communicate impact?||
 |12:20|1:00|Lunch |
-|2:00 |4:40|Working Group: Development of open sources tools for quantifying, capturing, summarising and visualising research impact|
+||||
+|2:00 |4:40|Working Groups: Development of open sources tools for quantifying, capturing, summarising and visualising research impact|
 |3:45||Afternoon Tea|
 |4:40|5:00| Working groups present ideas and progress|
