@@ -1,12 +1,14 @@
 ## Measuring Impact in the Mathematical & Statistical Sciences
 #### Thursday, October 4th, 2018.
 
-The programme for the day is split into two sections. The morning will consist of a series for short presentations on approaches to measuring impact. The second part of the day will be a practical session spent working on open science tools for measuring impact posted on the [GitHub Issues](https://github.com/ACEMS/measuring_impact_2018/issues). To propose an idea for an open science tool, or see what others have suggested, head over to the [GitHub Issues](https://github.com/ACEMS/measuring_impact_2018/issues) page through the tab above. 
+The programme for the day is split into two sections, **Morning Seminars** and an **Afternoon Working Group/Workshop**. 
+
+The morning will consist of a series for short presentations on approaches to measuring impact. The second part of the day will be a practical session spent developing/conceptualising open science tools for researchers to measure, gather, visualise and summarise impact information. Ideas for R packages are posted on the [GitHub Issues](https://github.com/ACEMS/measuring_impact_2018/issues). To propose an idea for an open science tool, or see what others have suggested, head over to the [GitHub Issues](https://github.com/ACEMS/measuring_impact_2018/issues) page. 
 
 | Start | End | Activity |  
 |:---- |:---- |:---------- |   
 |8:45|9:00 | Registration |
-|||**Seminar Presentations**| 
+|||**Morning Seminar Presentations**| 
 |9:00|9:20| Overview of Emerging Approaches to Measuring Impact - **[Adrian Barnett, QUT](http://staff.qut.edu.au/staff/barnetta/)**|
 |9:20| 9:40|Measuring Influence of Research Beyond Academia: Finding Evidence of and Enhancing Research Engagement and Impact - **[Quentin Pope, QUT](https://www.library.qut.edu.au/about/contact/staff/q_pope.jsp)**| 
 |9:40|10:00|Demonstrating Impact - **[Adrian Barnett, QUT](https://eprints.qut.edu.au/view/person/Barnsbee,_Louise.html)** and **[Louise Barnsbee, QUT](https://eprints.qut.edu.au/view/person/Barnsbee,_Louise.html)**|
@@ -17,7 +19,7 @@ The programme for the day is split into two sections. The morning will consist o
 |11:40|12:00|Demonstrating Impact: Experience with QUT ERA Case Studies & Preparing for the Future - **[Janet Baker, QUT](https://www.library.qut.edu.au/about/contact/staff/j_baker.jsp)**  |
 |12:00 |12:20| **Discussion & brainstorming** - What R Tools Can Support Researchers to Measure and Communicate Impact?||
 |12:20|1:00|Lunch|
-|||**Afternoon Working Groups**| 
+|||**Afternoon Working Groups/Workshop**| 
 |1:00|3:00|Developing Open Source Tools for Quantifying, Capturing, Summarising and Visualising Research Impact. Propose an open science tool for measuring impact through the [Issues Tab](https://github.com/ACEMS/measuring_impact_2018/issues) above.|
 |3:00|3:15|Afternoon Tea|
 |3:15|4:40|Continue working in groups|
