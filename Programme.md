@@ -2,9 +2,9 @@
 #### Thursday, October 4th, 2018.
 
 | Start | End | Activity | |   
-| :---- |:---- |:------- |:--|     
+| :---- |:---- |:---------- |:--|     
 |8:45|9:00 | Registration ||
-|9:00|9:20| Overview of Emerging Approaches to Measuring Impact|[Adrian Barnett (http://staff.qut.edu.au/staff/barnetta/),[Twitter](https://twitter.com/aidybarnett),
+|9:00|9:20| Overview of Emerging Approaches to Measuring Impact|[Adrian Barnett] (http://staff.qut.edu.au/staff/barnetta/),[Twitter](https://twitter.com/aidybarnett),
 [Git](https://github.com/agbarnett)||
 |9:20| 9:40|Measuring influence of research beyond academia: finding evidence of and enhancing research engagement and impact | |
 |10:00|10:30|Morning Tea ||
