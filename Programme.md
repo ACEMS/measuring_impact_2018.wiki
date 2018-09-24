@@ -18,7 +18,7 @@ The programme for the day is split into two sections. The morning will consist o
 |12:00 |12:20| **Discussion & brainstorming** - What R Tools Can Support Researchers to Measure and Communicate Impact?||
 |12:20|1:00|Lunch|
 |||**Afternoon Working Groups**| 
-|1:00|3:00|Developing Open Source Tools for Quantifying, Capturing, Summarising and Visualising Research Impact|
+|1:00|3:00|Developing Open Source Tools for Quantifying, Capturing, Summarising and Visualising Research Impact. Propose an open science tool for measuring impact through the [Issues Tab](https://github.com/ACEMS/measuring_impact_2018/issues) above.|
 |3:00|3:15|Afternoon Tea|
 |3:15|4:40|Continue working in groups|
 |4:40|5:00|Short Presentations from Working Groups|
