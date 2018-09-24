@@ -13,7 +13,7 @@
 |11:20|11:40|How can impact improve your research? (Title TBC)|
 |11:40|12:00|Demonstrating impact: Experience with QUT ERA case studies & Preparing for the future. |
 |12:00 |12:20| *Discussion & brainstorming*
-||What R tools can support researchers to measure and communicate impact? |
+|||What R tools can support researchers to measure and communicate impact? |
 |12:20|1:00|Lunch |
 |2:00 |4:40|Working Group: Development of open sources tools for quantifying, capturing, summarising and visualising research impact|
 |3:45||Afternoon Tea|
