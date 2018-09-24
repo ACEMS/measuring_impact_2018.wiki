@@ -1,4 +1,4 @@
-Welcome to the wiki for the **Measuring Impact for the Mathematica Sciences** work wiki. 
+Welcome to the wiki for the **Measuring Impact for the Mathematical Sciences** workshop. 
 
 Please see the Programme through the link to your right. Resources will be added as they become available. 
 
