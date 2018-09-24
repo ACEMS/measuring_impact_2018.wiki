@@ -16,7 +16,7 @@
 |12:00 |12:20| **Discussion & brainstorming** - What R tools can support researchers to measure and communicate impact?||
 |12:20|1:00|Lunch |
 |||**Afternoon Working Groups**| 
-|2:00|3:45|Developing open source tools for quantifying, capturing, summarising and visualising research impact|
-|3:45|4:00|Afternoon Tea|
-|4:00|4:40|Continue working in groups|
+|1:00|3:00|Developing open source tools for quantifying, capturing, summarising and visualising research impact|
+|3:00|3:15|Afternoon Tea|
+|3:15|4:40|Continue working in groups|
 |4:40|5:00| Working groups present ideas and progress|
