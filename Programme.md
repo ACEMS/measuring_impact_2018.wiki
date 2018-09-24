@@ -3,7 +3,7 @@
 
 The programme for the day is split into two sections, **Morning Seminars** and an **Afternoon Working Group/Workshop**. 
 
-The afternoon will be a practical session spent developing/conceptualising open science tools for measuring, gathering, visualising and summarising impact information. 
+The afternoon will be a practical session spent developing/conceptualising open science tools (predominantly R packages, but not restricted to this) for measuring, gathering, visualising and summarising impact information. 
 
 Ideas for R packages are posted on the [GitHub Issues](https://github.com/ACEMS/measuring_impact_2018/issues). To propose an idea for an open science tool, or see what others have suggested, head over to the [GitHub Issues](https://github.com/ACEMS/measuring_impact_2018/issues) page. 
 
