@@ -6,9 +6,9 @@
 |8:45|9:00 | Registration |
 |9:00|9:20| Overview of Emerging Approaches to Measuring Impact - **[Adrian Barnett](http://staff.qut.edu.au/staff/barnetta/)**, [Twitter](https://twitter.com/aidybarnett), [Git](https://github.com/agbarnett) |
 |9:20| 9:40|Measuring influence of research beyond academia: finding evidence of and enhancing research engagement and impact - **[Quentin Pope](https://www.library.qut.edu.au/about/contact/staff/q_pope.jsp)**| 
-|9:40|10:00|Demonstrating Impact - Adrian Barnett and [Louise Barnsbee](https://eprints.qut.edu.au/view/person/Barnsbee,_Louise.html)|
+|9:40|10:00|Demonstrating Impact - **Adrian Barnett** and **[Louise Barnsbee](https://eprints.qut.edu.au/view/person/Barnsbee,_Louise.html)**|
 |10:00|10:30|Morning Tea |
-|10:30|11:00|Measuring Impact in the enabling sciences: ARC perspective (20 min pres + 10 min questions)|
+|10:30|11:00|Measuring Impact in the enabling sciences: ARC perspective (20 min pres + 10 min questions) - **[Liz Visher](https://au.linkedin.com/in/liz-visher-94868152)**|
 ||||
 |11:00|11:20|Impact and Engagement through The Conversation and Other Amplifier Platforms|
 |11:20|11:40|How can impact improve your research? (Title TBC)|
