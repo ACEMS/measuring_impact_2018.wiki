@@ -1,4 +1,9 @@
+#Resources 
+This is a living document. Please recommend any resources to be added to the list below. 
+
 ## R packages
+1. API for CRAN downloads - [https://cranlogs.r-pkg.org/](https://cranlogs.r-pkg.org/](https://cranlogs.r-pkg.org/)
+> autogenerates a markdown code in order to embed a badge with download counts. For example. [![](https://cranlogs.r-pkg.org/badges/datapasta)](https://cran.r-project.org/package=datapasta) 
 
 ## Research Admin tools 
 
