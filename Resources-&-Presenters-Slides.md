@@ -1,8 +1,14 @@
 # Presenters Slides 
+1. Overview of Emerging Approaches to Measuring Impact - Adrian Barnett, QUT
+2. Measuring Influence of Research Beyond Academia: Finding Evidence of and Enhancing Research Engagement and Impact - Quentin Pope, QUT
+3. Demonstrating Impact - Louise Barnsbee, QUT
+4. Measuring Impact in the Enabling Sciences: ARC Perspective (Virtual Presentation) - Liz Visher, Director, Program Partnerships, Australian Research Council
+5. Impact and Engagement Through The Conversation and Other Amplifier Platforms - Axel Bruns, Digital Media Research Centre, QUT
+6. How Can Impact Improve Your Research? (Virtual Presentation) - Simon Deeming, Human Medical Research Institute.
+7. Demonstrating Impact: Experience with QUT ERA Case Studies & Preparing for the Future - Janet Baker, QUT
 
 
-
-#Resources 
+# Resources 
 This is a living document. Please recommend any resources to be added to the list below. 
 
 ## R packages
@@ -12,3 +18,7 @@ This is a living document. Please recommend any resources to be added to the lis
 ## Research Admin tools 
 
 1. Reducing the Adminstrative Burden on Researchers - Adrian Barnett - [https://aushsi.shinyapps.io/orcid/](https://aushsi.shinyapps.io/orcid/)  
+
+# Other 
+* Professor Mark Reed - Fast Track Impact: (website)[https://www.fasttrackimpact.com/], (podcast)[https://www.fasttrackimpact.com/podcast]
+* Citulike or Mendeley to explore who is reading your paper.
