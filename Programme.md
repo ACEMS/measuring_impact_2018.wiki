@@ -7,6 +7,8 @@ The afternoon will be a practical session spent developing/conceptualising open 
 
 Ideas for R packages are posted on the [GitHub Issues](https://github.com/ACEMS/measuring_impact_2018/issues). To propose an idea for an open science tool, or see what others have suggested, head over to the [GitHub Issues](https://github.com/ACEMS/measuring_impact_2018/issues) page. 
 
+Please see the [Resources and Presenters Slides](https://github.com/ACEMS/measuring_impact_2018/wiki/Resources-&-Presenters-Slides) link to your right for presenters slides. All available a slides are saved in this repo. 
+
 | Start | End | Activity |  
 |:---- |:---- |:---------- |   
 |8:45|9:00 | Registration |
