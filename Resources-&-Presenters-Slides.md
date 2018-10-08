@@ -11,7 +11,7 @@
 ***
 
 # Resources & Interesting links
-This is a living document. Please recommend any resources to be added to the list below. 
+This is a living document. Please contact [Jessie Roberts](https://github.com/jesse-jesse) to recommend any resources.
 
 ## R packages
 1. (cranlogs)[https://cranlogs.r-pkg.org/] - API for CRAN downloads
