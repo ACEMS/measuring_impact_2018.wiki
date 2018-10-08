@@ -1,10 +1,10 @@
 # Presenters Slides 
 1. [Overview of Emerging Approaches to Measuring Impact](https://github.com/ACEMS/measuring_impact_2018/blob/master/barnett_measurimg_impact_seminar_ACEMS_Oct.2018.pptx) - Adrian Barnett, QUT
-2. Measuring Influence of Research Beyond Academia: Finding Evidence of and Enhancing Research Engagement and Impact - Quentin Pope, QUT
+2. [Measuring Influence of Research Beyond Academia: Finding Evidence of and Enhancing Research Engagement and Impact](https://github.com/ACEMS/measuring_impact_2018/blob/master/quentin_pope_Tracking_Research_Impact_ACEMS_Oct_2018.pptx) - Quentin Pope, QUT
 3. Demonstrating Impact - Louise Barnsbee, QUT
-4. Measuring Impact in the Enabling Sciences: ARC Perspective (Virtual Presentation) - Liz Visher, Director, Program Partnerships, Australian Research Council
+4. Measuring Impact in the Enabling Sciences: ARC Perspective (Virtual Presentation) - Liz Visher, Director, Program Partnerships, Australian Research Council. See video presentation (link TBC)
 5. Impact and Engagement Through The Conversation and Other Amplifier Platforms - Axel Bruns, Digital Media Research Centre, QUT
-6. How Can Impact Improve Your Research? (Virtual Presentation) - Simon Deeming, Human Medical Research Institute.
+6. How Can Impact Improve Your Research? (Virtual Presentation) - Simon Deeming, Human Medical Research Institute. Presentation available soon. 
 7. [Demonstrating Impact: Experience with QUT ERA Case Studies & Preparing for the Future](https://github.com/ACEMS/measuring_impact_2018/blob/master/janet_baker_measuring_impact_seminar_ACEMS_oct_2018.pptx) - Janet Baker, QUT
 
 
