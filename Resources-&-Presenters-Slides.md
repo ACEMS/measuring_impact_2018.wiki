@@ -28,4 +28,3 @@ This is a living document. Please contact [Jessie Roberts](https://github.com/je
 * Citulike or Mendeley to explore who is reading your paper.
 * polymath
 * [Useful Science](http://www.usefulscience.org/)
-*
