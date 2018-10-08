@@ -23,8 +23,8 @@ This is a living document. Please recommend any resources to be added to the lis
 1. Reducing the Administrative Burden on Researchers - Adrian Barnett - [https://aushsi.shinyapps.io/orcid/](https://aushsi.shinyapps.io/orcid/)  
 
 ## Other 
-* Professor Mark Reed - Fast Track Impact: (website)[https://www.fasttrackimpact.com/], (podcast)[https://www.fasttrackimpact.com/podcast]
+* Professor Mark Reed - Fast Track Impact: [website](https://www.fasttrackimpact.com/), [podcast](https://www.fasttrackimpact.com/podcast)
 * Citulike or Mendeley to explore who is reading your paper.
 * polymath
-* (Useful Science)[http://www.usefulscience.org/]
+* [Useful Science](http://www.usefulscience.org/)
 *
