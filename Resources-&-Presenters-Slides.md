@@ -20,8 +20,8 @@ This is a living document. Please contact [Jessie Roberts](https://github.com/je
 
 ## Research Admin tools 
 
-1. Reducing the Administrative Burden on Researchers by Adrian Barnett - [https://aushsi.shinyapps.io/orcid/](https://aushsi.shinyapps.io/orcid/) 
-> A simple tool to customise and automatically format research publications in the format and date range required by grant application/review organisations. 
+1. Reducing the Administrative Burden on Researchers by [Adrian Barnett](https://github.com/agbarnett) - [https://aushsi.shinyapps.io/orcid/](https://aushsi.shinyapps.io/orcid/) 
+> A simple web tool that helps researchers create publication lists for grant/job applications. 
 
 ## Other 
 * Professor Mark Reed - Fast Track Impact: [website](https://www.fasttrackimpact.com/), [podcast](https://www.fasttrackimpact.com/podcast)
