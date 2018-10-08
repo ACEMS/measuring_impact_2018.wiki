@@ -8,6 +8,8 @@
 7. [Demonstrating Impact: Experience with QUT ERA Case Studies & Preparing for the Future](https://github.com/ACEMS/measuring_impact_2018/blob/master/janet_baker_measuring_impact_seminar_ACEMS_oct_2018.pptx) - Janet Baker, QUT
 
 
+***
+
 # Resources & Interesting links
 This is a living document. Please recommend any resources to be added to the list below. 
 
