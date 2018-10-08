@@ -8,7 +8,7 @@
 7. Demonstrating Impact: Experience with QUT ERA Case Studies & Preparing for the Future - Janet Baker, QUT
 
 
-# Resources 
+# Resources & Interesting links
 This is a living document. Please recommend any resources to be added to the list below. 
 
 ## R packages
@@ -19,7 +19,7 @@ This is a living document. Please recommend any resources to be added to the lis
 
 1. Reducing the Adminstrative Burden on Researchers - Adrian Barnett - [https://aushsi.shinyapps.io/orcid/](https://aushsi.shinyapps.io/orcid/)  
 
-# Other 
+## Other 
 * Professor Mark Reed - Fast Track Impact: (website)[https://www.fasttrackimpact.com/], (podcast)[https://www.fasttrackimpact.com/podcast]
 * Citulike or Mendeley to explore who is reading your paper.
 * polymath
