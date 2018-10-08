@@ -22,6 +22,8 @@ This is a living document. Please contact [Jessie Roberts](https://github.com/je
 
 1. Reducing the Administrative Burden on Researchers by [Adrian Barnett](https://github.com/agbarnett) - [https://aushsi.shinyapps.io/orcid/](https://aushsi.shinyapps.io/orcid/) 
 > A simple web tool that helps researchers create publication lists for grant/job applications. 
+## Publications 
+* Chubb, J.(2014). [How does the impact agenda fit with attitudes and ethics that motivate research](https://books.google.com.au/books?hl=en&lr=&id=ue-GAwAAQBAJ&oi=fnd&pg=PA20&dq=How+does+the+impact+agenda+Chubb&ots=yfpB5oX31-&sig=ylxvjeX_jb0I3siRTnwgi1OHFfA#v=onepage&q=How%20does%20the%20impact%20agenda%20Chubb&f=false) (pp. 20-32). SAGE Publications Ltd, London.
 
 ## Other 
 * Professor Mark Reed - Fast Track Impact: [website](https://www.fasttrackimpact.com/), [podcast](https://www.fasttrackimpact.com/podcast)
