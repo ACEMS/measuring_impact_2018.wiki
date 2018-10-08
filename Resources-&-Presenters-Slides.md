@@ -15,7 +15,7 @@ This is a living document. Please contact [Jessie Roberts](https://github.com/je
 
 ## R packages
 1. [cranlogs](https://cranlogs.r-pkg.org/) - API for CRAN downloads
-> autogenerates a markdown code for embedding a counter into a website.   
+> The website can also autogenerate markdown code for embedding a counter into a website.   
 > For example, the following badge relates to the datapasta package.
 [![](https://cranlogs.r-pkg.org/badges/datapasta)](https://cran.r-project.org/package=datapasta) 
 
