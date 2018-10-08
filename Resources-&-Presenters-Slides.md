@@ -1,5 +1,5 @@
 # Presenters Slides 
-1. Overview of Emerging Approaches to Measuring Impact - Adrian Barnett, QUT
+1. [Overview of Emerging Approaches to Measuring Impact](https://github.com/ACEMS/measuring_impact_2018/blob/master/barnett_measurimg_impact_seminar_ACEMS_Oct.2018.pptx) - Adrian Barnett, QUT
 2. Measuring Influence of Research Beyond Academia: Finding Evidence of and Enhancing Research Engagement and Impact - Quentin Pope, QUT
 3. Demonstrating Impact - Louise Barnsbee, QUT
 4. Measuring Impact in the Enabling Sciences: ARC Perspective (Virtual Presentation) - Liz Visher, Director, Program Partnerships, Australian Research Council
@@ -22,3 +22,6 @@ This is a living document. Please recommend any resources to be added to the lis
 # Other 
 * Professor Mark Reed - Fast Track Impact: (website)[https://www.fasttrackimpact.com/], (podcast)[https://www.fasttrackimpact.com/podcast]
 * Citulike or Mendeley to explore who is reading your paper.
+* polymath
+* (Useful Science)[http://www.usefulscience.org/]
+*
