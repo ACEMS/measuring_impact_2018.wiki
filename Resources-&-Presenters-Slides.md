@@ -5,7 +5,7 @@
 4. Measuring Impact in the Enabling Sciences: ARC Perspective (Virtual Presentation) - Liz Visher, Director, Program Partnerships, Australian Research Council
 5. Impact and Engagement Through The Conversation and Other Amplifier Platforms - Axel Bruns, Digital Media Research Centre, QUT
 6. How Can Impact Improve Your Research? (Virtual Presentation) - Simon Deeming, Human Medical Research Institute.
-7. (Demonstrating Impact: Experience with QUT ERA Case Studies & Preparing for the Future)[https://github.com/ACEMS/measuring_impact_2018/blob/master/janet_baker_measuring_impact_seminar_ACEMS_oct_2018.pptx] - Janet Baker, QUT
+7. [Demonstrating Impact: Experience with QUT ERA Case Studies & Preparing for the Future](https://github.com/ACEMS/measuring_impact_2018/blob/master/janet_baker_measuring_impact_seminar_ACEMS_oct_2018.pptx) - Janet Baker, QUT
 
 
 # Resources & Interesting links
