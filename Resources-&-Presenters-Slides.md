@@ -28,6 +28,8 @@ This is a living document. Please contact [Jessie Roberts](https://github.com/je
 
 ## Commercial Impact Tools 
 * [Vertigo Ventures Impact Tracker](http://www.vertigoventures.com/vv-impact-tracker/) 
+* [The GrantED Group](https://www.thegrantedgroup.com.au/)
+* [Clarivate](https://clarivate.com/) 
 
 ## Other 
 * Professor Mark Reed - Fast Track Impact: [website](https://www.fasttrackimpact.com/), [podcast](https://www.fasttrackimpact.com/podcast)
