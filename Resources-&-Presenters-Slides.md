@@ -43,3 +43,7 @@ This is a living document. Please contact [Jessie Roberts](https://github.com/je
 > _"Curiosity is what drives me, but as a mathematician, I am one step removed from application. But, that's where the engineers and scientists come in." (Chubb, 2014) .  
 
 > "What is the legacy of your research projects" Liz Visher, Australian Research Council
+
+# References 
+* Chubb, J., How Does the Impact Agenda Fit with Attitudes and Ethics that Motivate Research?, in Achieving Impact in Research, P. Denicolo, Editor. 2014, SAGE Publications Ltd: London. p. 1-14.
+
