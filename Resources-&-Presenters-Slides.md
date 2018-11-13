@@ -3,7 +3,7 @@
 2. [Measuring Influence of Research Beyond Academia: Finding Evidence of and Enhancing Research Engagement and Impact](https://github.com/ACEMS/measuring_impact_2018/blob/master/Quentin_Pope_TrackingResImpact_ACEMS_20181004_QP_final_github.pptx) - Quentin Pope, QUT
 3. [Demonstrating Impact](https://github.com/ACEMS/measuring_impact_2018/blob/master/louise_barnsbee_Demonstrating_Impact_ACEMS_Oct_2018.pptx) - Louise Barnsbee, QUT
 4. Measuring Impact in the Enabling Sciences: ARC Perspective (Virtual Presentation) - Liz Visher, Director, Program Partnerships, Australian Research Council. _(See video presentation - link TBC)_
-5. Impact and Engagement Through The Conversation and Other Amplifier Platforms - Axel Bruns, Digital Media Research Centre, QUT
+5. [Impact and Engagement Through The Conversation and Other Amplifier Platforms](https://github.com/ACEMS/measuring_impact_2018/blob/master/Axel_Bruns_Impact_and_Engagement_through_The%20Conversation.pptx) - Axel Bruns, Digital Media Research Centre, QUT
 6. How Can Impact Improve Your Research? (Virtual Presentation) - Simon Deeming, Human Medical Research Institute. _(Presentation slides available soon)_. 
 7. [Demonstrating Impact: Experience with QUT ERA Case Studies & Preparing for the Future](https://github.com/ACEMS/measuring_impact_2018/blob/master/janet_baker_measuring_impact_seminar_ACEMS_oct_2018.pptx) - Janet Baker, QUT
 
